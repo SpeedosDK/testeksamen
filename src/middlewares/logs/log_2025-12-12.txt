@@ -1,0 +1,1 @@
+2025-12-12 12:04:37: Anmodning: GET /api/budget {"transactionType":"Outcome","amount":450.5,"date":"2026-01-01T00:00:00.000Z","category":"693bf640f92a6d010d5f674c"}
